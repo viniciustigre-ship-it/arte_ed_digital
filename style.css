@@ -1,34 +1,30 @@
 :root {
-
     --cor-fundo: #f4f1ea;
     --cor-texto: #222222;
     --cor-principal: #1a5200;
-    --cor-segundaria: #3ec400;
+    --cor-secundaria: #3ec400;
     --cor-hover: #51ff00;
-    --cor-superfície: white;
+    --cor-superficie: #ffffff;
     --cor-card: #3f8b1b;
     --cor-legenda: #000000;
     --cor-clara: #bcffb6;
     --cor-rodape: #222222;
-
 }
 
 .tema-escuro {
     --cor-fundo: #121212;
     --cor-texto: #f5f5f5;
-    --cor-principal: #1a5200;
-    --cor-superfície: #1e1e1e;
+    --cor-principal: #2b7a0b;
+    --cor-superficie: #1e1e1e;
     --cor-card: #2b2530;
-    
+    --cor-legenda: #cccccc;
 }
 
 body {
-
     background-color: var(--cor-fundo);
-    color: var(--cor-fundo);
+    color: var(--cor-texto); /* Corrigido: antes estava --cor-fundo */
     font-family: Arial, sans-serif;
     margin: 0;
-
 }
 
 header {
@@ -36,7 +32,6 @@ header {
     color: var(--cor-clara);
     text-align: center;
     padding: 30px;
-
 }
 
 h1 {
@@ -59,7 +54,7 @@ nav {
 nav a {
     color: white;
     text-decoration: none;
-    background-color: var(--cor-segundaria);
+    background-color: var(--cor-secundaria);
     padding: 10px 15px;
     border-radius: 8px;
     margin: 5px;
@@ -68,6 +63,7 @@ nav a {
 
 nav a:hover {
     background-color: var(--cor-hover);
+    color: #000;
 }
 
 main {
@@ -76,7 +72,7 @@ main {
 }
 
 section {
-    background-color: var(--cor-superfície);
+    background-color: var(--cor-superficie);
     margin: 20px 0;
     padding: 20px;
     border-radius: 12px;
@@ -97,8 +93,13 @@ figcaption {
     margin-top: 8px;
 }
 
+figcaption a {
+    color: inherit;
+}
+
 .card {
     background-color: var(--cor-card);
+    color: #ffffff;
     padding: 15px;
     margin: 15px 0;
     border-left: 6px solid var(--cor-principal);
@@ -125,24 +126,21 @@ button {
     padding: 10px 15px;
     border-radius: 8px;
     cursor: pointer;
-
 }
 
 button:hover {
     background-color: var(--cor-hover);
-
+    color: #000;
 }
 
 .curtir {
     display: block;
     width: fit-content;
     margin: 20px auto;
-
 }
 
-
 .galeria {
-    display: 20px;
+    display: flex; /* Corrigido: antes estava display: 20px */
     gap: 20px;
     flex-wrap: wrap;
     justify-content: center;
@@ -162,4 +160,7 @@ button:hover {
     height: 50px;
     border-radius: 50%;
     font-size: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
